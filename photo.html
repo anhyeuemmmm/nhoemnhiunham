@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Photo Preview</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<h1>PREVIEW STAGE</h1>
+
+<div class="preview-wrap">
+  <!-- tools left -->
+  <div class="tools">
+    <h2>COLOR</h2>
+    <div class="colors">
+      <div class="color-swatch white" data-color="white" title="White"></div>
+      <div class="color-swatch blue" data-color="blue" title="Blue"></div>
+      <div class="color-swatch yellow" data-color="yellow" title="Yellow"></div>
+      <div class="color-swatch pink" data-color="pink" title="Pink"></div>
+      <div class="color-swatch black" data-color="black" title="Black"></div>
+    </div>
+
+    <h2>STICKER</h2>
+    <div class="sticker-list">
+      <img src="images/stickers/vn1.png" alt="vn1" data-name="vn1">
+      <img src="images/stickers/vn2.png" alt="vn2" data-name="vn2">
+      <img src="images/stickers/vn3.png" alt="vn3" data-name="vn3">
+      <img src="images/stickers/vn4.png" alt="vn4" data-name="vn4">
+      <img src="images/stickers/vn5.png" alt="vn5" data-name="vn5">
+    </div>
+
+    <div class="checkbox-row">
+      <input type="checkbox" id="dateCheckbox"><label for="dateCheckbox">DATE</label>
+    </div>
+
+    <div class="actions">
+      <button class="btn" id="downloadBtn">Download</button>
+      <button class="btn" id="takeNewBtn">Take New</button>
+    </div>
+  </div>
+
+  <!-- right preview strip -->
+  <div class="photo-strip" id="photoStrip">
+    <!-- three cells will be filled by JS -->
+    <div class="cell" id="cell1"></div>
+    <div class="cell" id="cell2"></div>
+    <div class="cell" id="cell3"></div>
+    <div style="height:6px;"></div>
+    <div style="text-align:center; font-weight:900;">VIET NAM</div>
+  </div>
+</div>
+
+<!-- hidden canvas used to build final image for download -->
+<canvas id="finalCanvas" style="display:none;"></canvas>
+
+<script src="js/photo.js"></script>
+</body>
+</html>

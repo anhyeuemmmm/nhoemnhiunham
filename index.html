@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PhotoBooth</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- Màn hình start -->
+<div id="start-container" class="vertical-center">
+    <div id="title-start">
+        <h1>PhotoBooth</h1>
+    </div>
+    <button id="start" onclick="start()">Start</button>
+</div>
+
+<!-- Màn hình chính -->
+<div class="photobooth-container" id="photobooth-container" style="display: none;">
+    <div class="title-container">
+        <h1>PhotoBooth</h1>
+    </div>
+
+    <div class="camera-container">
+        <div class="filter-buttons">
+            <button id="filter-normal">Normal</button>
+            <button id="filter-brighten">Brighten</button>
+            <button id="filter-pink">Pink</button>
+            <button id="filter-sepia">Sepia</button>
+            <button id="filter-blackwhite">Black & White</button>
+            <button id="flipButton" id="btn-flip">
+                <span class="icon ic-exchange" title="Lat"><i class="fas fa-sync-alt"></i></span>
+            </button>
+        </div>
+
+        <div class="video-area">
+            <video id="video" autoplay playsinline></video>
+            <button id="capture-btn">Start Capturing</button>
+            <canvas id="canvas" style="display:none;"></canvas>
+        </div>
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
